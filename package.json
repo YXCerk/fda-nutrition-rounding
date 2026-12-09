@@ -1,0 +1,46 @@
+{
+  "name": "fda-nutrition-rounding",
+  "version": "1.0.0",
+  "description": "Zero-dependency FDA 21 CFR 101.9 Nutrition Facts rounding rules and 2020 % Daily Value helpers for JavaScript and TypeScript.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fda",
+    "nutrition-facts",
+    "21-cfr-101",
+    "food-labeling",
+    "rounding",
+    "daily-value",
+    "nutrition",
+    "cottage-food"
+  ],
+  "author": "Xiao Yang",
+  "license": "MIT",
+  "homepage": "https://fdanutritionlabel.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YXCerk/fda-nutrition-rounding.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YXCerk/fda-nutrition-rounding/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
