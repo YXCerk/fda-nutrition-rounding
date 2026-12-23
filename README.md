@@ -2,7 +2,7 @@
 
 Zero-dependency JavaScript/TypeScript utilities implementing **U.S. FDA 21 CFR 101.9** Nutrition Facts rounding rules and **2020 Daily Values (`%DV`)** for adults and children ≥ 4 years.
 
-Extracted from and used in production by **[FDALabel](https://fdanutritionlabel.com)** — a browser-based FDA 21 CFR 101.9 Food & 21 CFR 101.36 Supplement Facts label generator with baking moisture loss, cottage food state disclaimers, and Avery/thermal roll printing.
+Extracted from and used in production by **[FDALabel (fdanutritionlabel.com)](https://fdanutritionlabel.com/)** — an independent browser-based FDA 21 CFR 101.9 Food & 21 CFR 101.36 Supplement Facts label generator (not affiliated with the US FDA or FDA NCTR drug labeling databases) with baking moisture loss, 50-state cottage food disclaimers, live-text Illustrator SVG export, and Avery/thermal roll printing. Test every rounding boundary interactively on the [FDA Rounding Rules Chart & Tester](https://fdanutritionlabel.com/guides/fda-rounding-rules/).
 
 ## Quick start
 
